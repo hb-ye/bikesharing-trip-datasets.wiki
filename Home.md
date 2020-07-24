@@ -8,7 +8,7 @@ The information for each trip usually includes:
 * Trip duration
 * Other information depending on the service provided
 
-# US
+**# US**
 
 ## Austin
 * Company: BCycle https://austin.bcycle.com/
@@ -46,7 +46,7 @@ The information for each trip usually includes:
 * Company: Capital Bikeshare https://www.capitalbikeshare.com/
 * Trip data page: https://www.capitalbikeshare.com/system-data
 
-# Canada
+**# Canada**
 
 ## Montreal
 * Company: BIXI https://www.bixi.com/en
@@ -60,7 +60,7 @@ The information for each trip usually includes:
 * Company: Mobi https://www.mobibikes.ca/en
 * Trip data page: https://www.mobibikes.ca/en/system-data
 
-# Europe
+**# Europe**
 
 ## Helsinki and Espoo
 * Company: City Bikes https://kaupunkipyorat.hsl.fi/en
@@ -78,12 +78,12 @@ The information for each trip usually includes:
 * Company: Oslo City Bike https://oslobysykkel.no/en
 * Trip data page:  https://oslobysykkel.no/en/open-data/historical
 
-# Mexico
+**# Mexico**
 
 ## Guadalajara
 * Company: MiBici https://www.mibici.net/en/
 * Trip data page: https://www.mibici.net/en/open-data/
 
-## 
+## Mexico City
 * Company: ECOBICI https://www.ecobici.cdmx.gob.mx/en
 * Trip data page: 
