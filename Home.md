@@ -1,8 +1,8 @@
 This is an incomplete list of the trip datasets of the (docked) bikesharing systems in different cities.
 
 The information for each trip usually includes:
-* Trip start time
-* Trip end time
+* Trip start data and time
+* Trip end data and time
 * Trip start dock/station
 * Trip end dock/station
 * Trip duration
