@@ -42,6 +42,10 @@ The information for each trip usually includes:
 * Name: Indego https://www.rideindego.com/
 * Trip data page: https://www.rideindego.com/about/data/
 
+## Portland
+* Name: BIKETOWN https://www.biketownpdx.com/
+* Trip data page: https://www.biketownpdx.com/system-data
+
 ## San Francisco Bay Area
 * Name: Bay Wheels https://www.lyft.com/bikes/bay-wheels
 * Trip data page: https://www.lyft.com/bikes/bay-wheels/system-data
