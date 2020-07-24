@@ -6,7 +6,7 @@ The information for each trip usually includes:
 * Trip start dock/station
 * Trip end dock/station
 * Trip duration
-* Other information depending on the service provided
+* Other information depending on the service provider
 
 # **US**
 
