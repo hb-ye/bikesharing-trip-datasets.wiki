@@ -70,7 +70,7 @@ The information for each trip usually includes:
 
 # **Europe**
 
-## Helsinki and Espoo
+## Edinburgh
 * Just Eat Cycles https://edinburghcyclehire.com/
 * Trip data page: https://edinburghcyclehire.com/open-data
 
